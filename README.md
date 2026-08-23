@@ -28,18 +28,6 @@ While draft choices clearly influence **how a game must be played**, the results
 
 This creates an interesting contrast with solo queue, where champion selection and composition are predictive of outcomes. One possible explanation is that professional teams are significantly better at drafting around their players, adapting their strategies to different compositions, and executing around a draft's strengths and weaknesses.
 
-At that level of play, other variables may dominate the signal contained in champion selection, including:
-
-* Team and player strength
-* Individual champion proficiency
-* Coordination and execution
-* Current team form
-* Macro decision-making
-* Coaching and preparation
-* Patch-specific strategy
-
-The distinction is important: **a variable can have a meaningful effect on gameplay without containing enough independent information to reliably predict the winner.**
-
 ## Dataset
 
 Professional match data was sourced from **Oracle's Elixir**, a public dataset containing detailed historical League of Legends esports match data.
